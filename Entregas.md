@@ -4,3 +4,8 @@
 [Entrevista 2](https://drive.google.com/file/d/0By_r3_1RmGlLNFFtOEo2OVlla3c/view)
 
 [Documento SRS](https://drive.google.com/file/d/0By_r3_1RmGlLWVBPOXBlcXJkaFU/view)
+
+# Entrega 2
+[DER físico](https://drive.google.com/open?id=0B4fvWjRLDe8gNkdNTGhSWUFOaUU)
+
+[DER conceptual](https://drive.google.com/open?id=0B4fvWjRLDe8gLWRNakcta05HdXc)
