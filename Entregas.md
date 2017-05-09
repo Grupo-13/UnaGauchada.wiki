@@ -9,3 +9,8 @@
 [DER físico](https://drive.google.com/open?id=0B4fvWjRLDe8gNkdNTGhSWUFOaUU)
 
 [DER conceptual](https://drive.google.com/open?id=0B4fvWjRLDe8gLWRNakcta05HdXc)
+
+# Entrega 3
+[PGP](https://drive.google.com/open?id=0B4fvWjRLDe8gdXZvckhtQnR1dlE)
+
+[Riesgos](https://drive.google.com/open?id=0B4fvWjRLDe8gSm5Qdm5wT2p1MWM)
